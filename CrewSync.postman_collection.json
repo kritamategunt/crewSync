@@ -1,0 +1,49 @@
+{
+  "info": {
+    "name": "CrewSync API",
+    "_postman_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "description": "Postman collection for CrewSync API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5143",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "Weather",
+      "item": [
+        {
+          "name": "Get Weather Forecast",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/weatherforecast",
+              "host": ["{{baseUrl}}"],
+              "path": ["weatherforecast"]
+            },
+            "description": "Returns a 5-day weather forecast with temperature in Celsius and Fahrenheit."
+          },
+          "response": [
+            {
+              "name": "200 OK - Sample Response",
+              "status": "OK",
+              "code": 200,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "[\n  {\n    \"date\": \"2026-06-22\",\n    \"temperatureC\": 25,\n    \"summary\": \"Warm\",\n    \"temperatureF\": 76\n  }\n]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

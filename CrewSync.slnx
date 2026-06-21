@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CrewSync.Api/CrewSync.Api.csproj" />
+    <Project Path="src/CrewSync.Core/CrewSync.Core.csproj" />
+    <Project Path="src/CrewSync.Infrastructure/CrewSync.Infrastructure.csproj" />
+  </Folder>
+</Solution>
